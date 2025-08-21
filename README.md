@@ -2,11 +2,11 @@
 Сделайте вид, что MAX «не работает» на вашем устройстве, в случае, когда вас требуют его установить.
 
 <p align="center">
-  <img src="docs/images/img1.jpg" width="240"/>
-  <img src="docs/images/img2.jpg" width="240"/>
-  <img src="docs/images/img3.jpg" width="240"/>
-  <img src="docs/images/img4.jpg" width="240"/>
-  <img src="docs/images/img5.jpg" width="240"/>
+  <img src="docs/img1.jpg" width="240"/>
+  <img src="docs/img2.jpg" width="240"/>
+  <img src="docs/img3.jpg" width="240"/>
+  <img src="docs/img4.jpg" width="240"/>
+  <img src="docs/img5.jpg" width="240"/>
 </p>
 
 ## Особенности
@@ -22,5 +22,5 @@
 
 Автор не выступает против государственного мессенджера «MAX» и не призывает нарушать правила эксплуатации устройств или сервисов. Приложение предоставляется исключительно в ознакомительных/образовательных целях «как есть», без гарантий. Вы несёте полную ответственность за использование на своём устройстве и за соблюдение всех применимых правил и законов.
 
-- (readme вдохновлён «(скаМ — Сломайте Макс)[https://github.com/scaik/scam-max-disabler]»)
-- Проект вдохновлён видео (Zanza — Как сделать "неработающий" MAX и обмануть учителей))[https://www.youtube.com/watch?v=d5eSaqbVxeQ]
+- README.md вдохновлён [скаМ — Сломайте Макс](https://github.com/scaik/scam-max-disabler)
+- Проект вдохновлён видео [Zanza — Как сделать "неработающий" MAX и обмануть учителей)](https://www.youtube.com/watch?v=d5eSaqbVxeQ)
